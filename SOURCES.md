@@ -227,7 +227,8 @@ All the new discoveries in astronomy, which prove the immense grandeur and magni
 
 ## Collected works, Cavafy
 
-Poem on the past as candles cold, melted, candles bent. Candles. 
+Poem on the past as candles cold, melted, candles bent. The days of the future are a sequence of lit candles.
+Candles. 
 
 
 ## Essay Concerning Human Understanding. By John Locke.
