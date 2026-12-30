@@ -227,7 +227,7 @@ All the new discoveries in astronomy, which prove the immense grandeur and magni
 
 ## Collected works, Cavafy
 
-Poem on the past as candle stubs, Candles.
+Poem on the past as candles cold, melted, candles bent. Candles. 
 
 
 ## Essay Concerning Human Understanding. By John Locke.
