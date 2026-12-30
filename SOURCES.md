@@ -227,7 +227,7 @@ All the new discoveries in astronomy, which prove the immense grandeur and magni
 
 ## Collected works, Cavafy
 
-Poem on the past as candles cold, melted, candles bent. The days of the future are a sequence of lit candles.
+Poem on the past as candles cold, melted, candles bent. The days of the future are a sequence of lit candles. Warm and lively.
 Candles. 
 
 
